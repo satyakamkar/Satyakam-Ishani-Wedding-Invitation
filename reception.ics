@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Satyakam Ishani//Wedding Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:reception-20270207-satyakam-ishani@satyakamkar.github.io
+DTSTAMP:20261207T000000Z
+DTSTART:20270207T070000Z
+DTEND:20270207T103000Z
+SUMMARY:Reception – Satyakam & Ishani
+LOCATION:BB Convention\, Cuttack-Puri Bypass Road\, Bhubaneswar
+DESCRIPTION:Grand Reception of Satyakam & Ishani. 12:30 PM onwards. Directions: https://maps.app.goo.gl/Gu61far4TUzNzHww7
+URL:https://satyakamkar.github.io/Satyakam-Ishani-Wedding-Invitation/
+BEGIN:VALARM
+TRIGGER:-P1D
+ACTION:DISPLAY
+DESCRIPTION:Reception tomorrow – Satyakam & Ishani
+END:VALARM
+END:VEVENT
+END:VCALENDAR
